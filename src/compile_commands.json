@@ -1,0 +1,626 @@
+[
+{
+  "directory": "/home/aditya/hqc/src/lib",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/fips202.dir/fips202/fips202.c.o -c /home/aditya/hqc/lib/fips202/fips202.c",
+  "file": "/home/aditya/hqc/lib/fips202/fips202.c",
+  "output": "lib/CMakeFiles/fips202.dir/fips202/fips202.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/common/code.c.o -c /home/aditya/hqc/src/common/code.c",
+  "file": "/home/aditya/hqc/src/common/code.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/common/code.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/common/crypto_memset.c.o -c /home/aditya/hqc/src/common/crypto_memset.c",
+  "file": "/home/aditya/hqc/src/common/crypto_memset.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/common/crypto_memset.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/common/fft.c.o -c /home/aditya/hqc/src/common/fft.c",
+  "file": "/home/aditya/hqc/src/common/fft.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/common/fft.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/common/kem.c.o -c /home/aditya/hqc/src/common/kem.c",
+  "file": "/home/aditya/hqc/src/common/kem.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/common/kem.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/common/symmetric.c.o -c /home/aditya/hqc/src/common/symmetric.c",
+  "file": "/home/aditya/hqc/src/common/symmetric.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/common/symmetric.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/x86_64/common/hqc.c.o -c /home/aditya/hqc/src/x86_64/common/hqc.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/x86_64/common/hqc.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/x86_64/common/parsing.c.o -c /home/aditya/hqc/src/x86_64/common/parsing.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/parsing.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/x86_64/common/parsing.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/x86_64/common/hqc-1/gf2x.c.o -c /home/aditya/hqc/src/x86_64/common/hqc-1/gf2x.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc-1/gf2x.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/x86_64/common/hqc-1/gf2x.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/x86_64/avx256/gf.c.o -c /home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/x86_64/avx256/gf.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/x86_64/avx256/reed_muller.c.o -c /home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/x86_64/avx256/reed_muller.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/x86_64/avx256/vector.c.o -c /home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/x86_64/avx256/vector.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_1_x86_64.dir/x86_64/avx256/hqc-1/reed_solomon.c.o -c /home/aditya/hqc/src/x86_64/avx256/hqc-1/reed_solomon.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/hqc-1/reed_solomon.c",
+  "output": "src/CMakeFiles/hqc_1_x86_64.dir/x86_64/avx256/hqc-1/reed_solomon.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/common/code.c.o -c /home/aditya/hqc/src/common/code.c",
+  "file": "/home/aditya/hqc/src/common/code.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/common/code.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/common/crypto_memset.c.o -c /home/aditya/hqc/src/common/crypto_memset.c",
+  "file": "/home/aditya/hqc/src/common/crypto_memset.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/common/crypto_memset.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/common/fft.c.o -c /home/aditya/hqc/src/common/fft.c",
+  "file": "/home/aditya/hqc/src/common/fft.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/common/fft.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/common/kem.c.o -c /home/aditya/hqc/src/common/kem.c",
+  "file": "/home/aditya/hqc/src/common/kem.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/common/kem.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/common/symmetric.c.o -c /home/aditya/hqc/src/common/symmetric.c",
+  "file": "/home/aditya/hqc/src/common/symmetric.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/common/symmetric.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/x86_64/common/hqc.c.o -c /home/aditya/hqc/src/x86_64/common/hqc.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/x86_64/common/hqc.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/x86_64/common/parsing.c.o -c /home/aditya/hqc/src/x86_64/common/parsing.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/parsing.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/x86_64/common/parsing.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/x86_64/common/hqc-3/gf2x.c.o -c /home/aditya/hqc/src/x86_64/common/hqc-3/gf2x.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc-3/gf2x.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/x86_64/common/hqc-3/gf2x.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/x86_64/avx256/gf.c.o -c /home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/x86_64/avx256/gf.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/x86_64/avx256/reed_muller.c.o -c /home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/x86_64/avx256/reed_muller.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/x86_64/avx256/vector.c.o -c /home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/x86_64/avx256/vector.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_3_x86_64.dir/x86_64/avx256/hqc-3/reed_solomon.c.o -c /home/aditya/hqc/src/x86_64/avx256/hqc-3/reed_solomon.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/hqc-3/reed_solomon.c",
+  "output": "src/CMakeFiles/hqc_3_x86_64.dir/x86_64/avx256/hqc-3/reed_solomon.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/common/code.c.o -c /home/aditya/hqc/src/common/code.c",
+  "file": "/home/aditya/hqc/src/common/code.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/common/code.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/common/crypto_memset.c.o -c /home/aditya/hqc/src/common/crypto_memset.c",
+  "file": "/home/aditya/hqc/src/common/crypto_memset.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/common/crypto_memset.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/common/fft.c.o -c /home/aditya/hqc/src/common/fft.c",
+  "file": "/home/aditya/hqc/src/common/fft.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/common/fft.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/common/kem.c.o -c /home/aditya/hqc/src/common/kem.c",
+  "file": "/home/aditya/hqc/src/common/kem.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/common/kem.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/common/symmetric.c.o -c /home/aditya/hqc/src/common/symmetric.c",
+  "file": "/home/aditya/hqc/src/common/symmetric.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/common/symmetric.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/x86_64/common/hqc.c.o -c /home/aditya/hqc/src/x86_64/common/hqc.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/x86_64/common/hqc.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/x86_64/common/parsing.c.o -c /home/aditya/hqc/src/x86_64/common/parsing.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/parsing.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/x86_64/common/parsing.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/x86_64/common/hqc-5/gf2x.c.o -c /home/aditya/hqc/src/x86_64/common/hqc-5/gf2x.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc-5/gf2x.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/x86_64/common/hqc-5/gf2x.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/x86_64/avx256/gf.c.o -c /home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/x86_64/avx256/gf.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/x86_64/avx256/reed_muller.c.o -c /home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/x86_64/avx256/reed_muller.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/x86_64/avx256/vector.c.o -c /home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/x86_64/avx256/vector.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/src",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/hqc_5_x86_64.dir/x86_64/avx256/hqc-5/reed_solomon.c.o -c /home/aditya/hqc/src/x86_64/avx256/hqc-5/reed_solomon.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/hqc-5/reed_solomon.c",
+  "output": "src/CMakeFiles/hqc_5_x86_64.dir/x86_64/avx256/hqc-5/reed_solomon.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests",
+  "command": "/usr/bin/cc -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/tests/external/munit -std=c11 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-error -Wno-newline-eof -Wno-gnu -o CMakeFiles/munit.dir/external/munit/munit.c.o -c /home/aditya/hqc/tests/external/munit/munit.c",
+  "file": "/home/aditya/hqc/tests/external/munit/munit.c",
+  "output": "tests/CMakeFiles/munit.dir/external/munit/munit.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_unit_hqc_1_avx256.dir/test_gf.c.o -c /home/aditya/hqc/tests/unit/test_gf.c",
+  "file": "/home/aditya/hqc/tests/unit/test_gf.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_1_avx256.dir/test_gf.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_unit_hqc_1_avx256.dir/test_reed_solomon.c.o -c /home/aditya/hqc/tests/unit/test_reed_solomon.c",
+  "file": "/home/aditya/hqc/tests/unit/test_reed_solomon.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_1_avx256.dir/test_reed_solomon.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -mavx2 -mpopcnt -o CMakeFiles/test_unit_hqc_1_avx256.dir/test_vector.c.o -c /home/aditya/hqc/tests/unit/test_vector.c",
+  "file": "/home/aditya/hqc/tests/unit/test_vector.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_1_avx256.dir/test_vector.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_unit_hqc_1_avx256.dir/tests_main.c.o -c /home/aditya/hqc/tests/unit/tests_main.c",
+  "file": "/home/aditya/hqc/tests/unit/tests_main.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_1_avx256.dir/tests_main.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_unit_hqc_3_avx256.dir/test_gf.c.o -c /home/aditya/hqc/tests/unit/test_gf.c",
+  "file": "/home/aditya/hqc/tests/unit/test_gf.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_3_avx256.dir/test_gf.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_unit_hqc_3_avx256.dir/test_reed_solomon.c.o -c /home/aditya/hqc/tests/unit/test_reed_solomon.c",
+  "file": "/home/aditya/hqc/tests/unit/test_reed_solomon.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_3_avx256.dir/test_reed_solomon.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -mavx2 -mpopcnt -o CMakeFiles/test_unit_hqc_3_avx256.dir/test_vector.c.o -c /home/aditya/hqc/tests/unit/test_vector.c",
+  "file": "/home/aditya/hqc/tests/unit/test_vector.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_3_avx256.dir/test_vector.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_unit_hqc_3_avx256.dir/tests_main.c.o -c /home/aditya/hqc/tests/unit/tests_main.c",
+  "file": "/home/aditya/hqc/tests/unit/tests_main.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_3_avx256.dir/tests_main.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_unit_hqc_5_avx256.dir/test_gf.c.o -c /home/aditya/hqc/tests/unit/test_gf.c",
+  "file": "/home/aditya/hqc/tests/unit/test_gf.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_5_avx256.dir/test_gf.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_unit_hqc_5_avx256.dir/test_reed_solomon.c.o -c /home/aditya/hqc/tests/unit/test_reed_solomon.c",
+  "file": "/home/aditya/hqc/tests/unit/test_reed_solomon.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_5_avx256.dir/test_reed_solomon.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -mavx2 -mpopcnt -o CMakeFiles/test_unit_hqc_5_avx256.dir/test_vector.c.o -c /home/aditya/hqc/tests/unit/test_vector.c",
+  "file": "/home/aditya/hqc/tests/unit/test_vector.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_5_avx256.dir/test_vector.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/unit",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DHQC_X86_IMPL=avx256 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/tests -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_unit_hqc_5_avx256.dir/tests_main.c.o -c /home/aditya/hqc/tests/unit/tests_main.c",
+  "file": "/home/aditya/hqc/tests/unit/tests_main.c",
+  "output": "tests/unit/CMakeFiles/test_unit_hqc_5_avx256.dir/tests_main.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/api",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/api -I/home/aditya/hqc/tests -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_api_hqc_1.dir/tests_main.c.o -c /home/aditya/hqc/tests/api/tests_main.c",
+  "file": "/home/aditya/hqc/tests/api/tests_main.c",
+  "output": "tests/api/CMakeFiles/test_api_hqc_1.dir/tests_main.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/api",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/api -I/home/aditya/hqc/tests -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_api_hqc_1.dir/test_kem.c.o -c /home/aditya/hqc/tests/api/test_kem.c",
+  "file": "/home/aditya/hqc/tests/api/test_kem.c",
+  "output": "tests/api/CMakeFiles/test_api_hqc_1.dir/test_kem.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/api",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/api -I/home/aditya/hqc/tests -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_api_hqc_1.dir/test_pke.c.o -c /home/aditya/hqc/tests/api/test_pke.c",
+  "file": "/home/aditya/hqc/tests/api/test_pke.c",
+  "output": "tests/api/CMakeFiles/test_api_hqc_1.dir/test_pke.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/api",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/api -I/home/aditya/hqc/tests -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_api_hqc_3.dir/tests_main.c.o -c /home/aditya/hqc/tests/api/tests_main.c",
+  "file": "/home/aditya/hqc/tests/api/tests_main.c",
+  "output": "tests/api/CMakeFiles/test_api_hqc_3.dir/tests_main.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/api",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/api -I/home/aditya/hqc/tests -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_api_hqc_3.dir/test_kem.c.o -c /home/aditya/hqc/tests/api/test_kem.c",
+  "file": "/home/aditya/hqc/tests/api/test_kem.c",
+  "output": "tests/api/CMakeFiles/test_api_hqc_3.dir/test_kem.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/api",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/api -I/home/aditya/hqc/tests -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_api_hqc_3.dir/test_pke.c.o -c /home/aditya/hqc/tests/api/test_pke.c",
+  "file": "/home/aditya/hqc/tests/api/test_pke.c",
+  "output": "tests/api/CMakeFiles/test_api_hqc_3.dir/test_pke.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/api",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/api -I/home/aditya/hqc/tests -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_api_hqc_5.dir/tests_main.c.o -c /home/aditya/hqc/tests/api/tests_main.c",
+  "file": "/home/aditya/hqc/tests/api/tests_main.c",
+  "output": "tests/api/CMakeFiles/test_api_hqc_5.dir/tests_main.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/api",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/api -I/home/aditya/hqc/tests -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_api_hqc_5.dir/test_kem.c.o -c /home/aditya/hqc/tests/api/test_kem.c",
+  "file": "/home/aditya/hqc/tests/api/test_kem.c",
+  "output": "tests/api/CMakeFiles/test_api_hqc_5.dir/test_kem.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/api",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/tests/api -I/home/aditya/hqc/tests -I/home/aditya/hqc/tests/external/munit -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/test_api_hqc_5.dir/test_pke.c.o -c /home/aditya/hqc/tests/api/test_pke.c",
+  "file": "/home/aditya/hqc/tests/api/test_pke.c",
+  "output": "tests/api/CMakeFiles/test_api_hqc_5.dir/test_pke.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -I/home/aditya/hqc/src/x86_64/avx256 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -o CMakeFiles/test_kat_hqc_1.dir/test_kat.c.o -c /home/aditya/hqc/tests/kats/test_kat.c",
+  "file": "/home/aditya/hqc/tests/kats/test_kat.c",
+  "output": "tests/kats/CMakeFiles/test_kat_hqc_1.dir/test_kat.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/test_intermediates_values.c.o -c /home/aditya/hqc/tests/kats/test_intermediates_values.c",
+  "file": "/home/aditya/hqc/tests/kats/test_intermediates_values.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/test_intermediates_values.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/common/code.c.o -c /home/aditya/hqc/src/common/code.c",
+  "file": "/home/aditya/hqc/src/common/code.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/common/code.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/common/crypto_memset.c.o -c /home/aditya/hqc/src/common/crypto_memset.c",
+  "file": "/home/aditya/hqc/src/common/crypto_memset.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/common/crypto_memset.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/common/fft.c.o -c /home/aditya/hqc/src/common/fft.c",
+  "file": "/home/aditya/hqc/src/common/fft.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/common/fft.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/common/kem.c.o -c /home/aditya/hqc/src/common/kem.c",
+  "file": "/home/aditya/hqc/src/common/kem.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/common/kem.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/common/symmetric.c.o -c /home/aditya/hqc/src/common/symmetric.c",
+  "file": "/home/aditya/hqc/src/common/symmetric.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/common/symmetric.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/common/hqc-1/gf2x.c.o -c /home/aditya/hqc/src/x86_64/common/hqc-1/gf2x.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc-1/gf2x.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/common/hqc-1/gf2x.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/common/hqc.c.o -c /home/aditya/hqc/src/x86_64/common/hqc.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/common/hqc.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/common/parsing.c.o -c /home/aditya/hqc/src/x86_64/common/parsing.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/parsing.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/common/parsing.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/avx256/gf.c.o -c /home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/avx256/gf.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/avx256/reed_muller.c.o -c /home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/avx256/reed_muller.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/avx256/vector.c.o -c /home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/avx256/vector.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/avx256/hqc-1/reed_solomon.c.o -c /home/aditya/hqc/src/x86_64/avx256/hqc-1/reed_solomon.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/hqc-1/reed_solomon.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_1.dir/__/__/x86_64/avx256/hqc-1/reed_solomon.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -I/home/aditya/hqc/src/x86_64/avx256 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -o CMakeFiles/test_kat_hqc_3.dir/test_kat.c.o -c /home/aditya/hqc/tests/kats/test_kat.c",
+  "file": "/home/aditya/hqc/tests/kats/test_kat.c",
+  "output": "tests/kats/CMakeFiles/test_kat_hqc_3.dir/test_kat.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/test_intermediates_values.c.o -c /home/aditya/hqc/tests/kats/test_intermediates_values.c",
+  "file": "/home/aditya/hqc/tests/kats/test_intermediates_values.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/test_intermediates_values.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/common/code.c.o -c /home/aditya/hqc/src/common/code.c",
+  "file": "/home/aditya/hqc/src/common/code.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/common/code.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/common/crypto_memset.c.o -c /home/aditya/hqc/src/common/crypto_memset.c",
+  "file": "/home/aditya/hqc/src/common/crypto_memset.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/common/crypto_memset.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/common/fft.c.o -c /home/aditya/hqc/src/common/fft.c",
+  "file": "/home/aditya/hqc/src/common/fft.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/common/fft.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/common/kem.c.o -c /home/aditya/hqc/src/common/kem.c",
+  "file": "/home/aditya/hqc/src/common/kem.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/common/kem.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/common/symmetric.c.o -c /home/aditya/hqc/src/common/symmetric.c",
+  "file": "/home/aditya/hqc/src/common/symmetric.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/common/symmetric.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/common/hqc-3/gf2x.c.o -c /home/aditya/hqc/src/x86_64/common/hqc-3/gf2x.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc-3/gf2x.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/common/hqc-3/gf2x.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/common/hqc.c.o -c /home/aditya/hqc/src/x86_64/common/hqc.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/common/hqc.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/common/parsing.c.o -c /home/aditya/hqc/src/x86_64/common/parsing.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/parsing.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/common/parsing.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/avx256/gf.c.o -c /home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/avx256/gf.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/avx256/reed_muller.c.o -c /home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/avx256/reed_muller.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/avx256/vector.c.o -c /home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/avx256/vector.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/avx256/hqc-3/reed_solomon.c.o -c /home/aditya/hqc/src/x86_64/avx256/hqc-3/reed_solomon.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/hqc-3/reed_solomon.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_3.dir/__/__/x86_64/avx256/hqc-3/reed_solomon.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -I/home/aditya/hqc/src/x86_64/avx256 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -o CMakeFiles/test_kat_hqc_5.dir/test_kat.c.o -c /home/aditya/hqc/tests/kats/test_kat.c",
+  "file": "/home/aditya/hqc/tests/kats/test_kat.c",
+  "output": "tests/kats/CMakeFiles/test_kat_hqc_5.dir/test_kat.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/test_intermediates_values.c.o -c /home/aditya/hqc/tests/kats/test_intermediates_values.c",
+  "file": "/home/aditya/hqc/tests/kats/test_intermediates_values.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/test_intermediates_values.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/common/code.c.o -c /home/aditya/hqc/src/common/code.c",
+  "file": "/home/aditya/hqc/src/common/code.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/common/code.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/common/crypto_memset.c.o -c /home/aditya/hqc/src/common/crypto_memset.c",
+  "file": "/home/aditya/hqc/src/common/crypto_memset.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/common/crypto_memset.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/common/fft.c.o -c /home/aditya/hqc/src/common/fft.c",
+  "file": "/home/aditya/hqc/src/common/fft.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/common/fft.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/common/kem.c.o -c /home/aditya/hqc/src/common/kem.c",
+  "file": "/home/aditya/hqc/src/common/kem.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/common/kem.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/common/symmetric.c.o -c /home/aditya/hqc/src/common/symmetric.c",
+  "file": "/home/aditya/hqc/src/common/symmetric.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/common/symmetric.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/common/hqc-5/gf2x.c.o -c /home/aditya/hqc/src/x86_64/common/hqc-5/gf2x.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc-5/gf2x.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/common/hqc-5/gf2x.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/common/hqc.c.o -c /home/aditya/hqc/src/x86_64/common/hqc.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/hqc.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/common/hqc.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/common/parsing.c.o -c /home/aditya/hqc/src/x86_64/common/parsing.c",
+  "file": "/home/aditya/hqc/src/x86_64/common/parsing.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/common/parsing.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/avx256/gf.c.o -c /home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/gf.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/avx256/gf.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/avx256/reed_muller.c.o -c /home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/reed_muller.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/avx256/reed_muller.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/avx256/vector.c.o -c /home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/vector.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/avx256/vector.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/kats",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -DVERBOSE -I/home/aditya/hqc/tests/kats -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/lib/nist-rng -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -Wno-unused-result -Wno-error=unused-result -Wno-missing-prototypes -o CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/avx256/hqc-5/reed_solomon.c.o -c /home/aditya/hqc/src/x86_64/avx256/hqc-5/reed_solomon.c",
+  "file": "/home/aditya/hqc/src/x86_64/avx256/hqc-5/reed_solomon.c",
+  "output": "tests/kats/CMakeFiles/test_intermediates_values_hqc_5.dir/__/__/x86_64/avx256/hqc-5/reed_solomon.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/bench",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/tests/bench -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-1 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/src/common/hqc-1 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-1 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-1 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/benchmark_kem_hqc_1.dir/benchmark_kem.c.o -c /home/aditya/hqc/tests/bench/benchmark_kem.c",
+  "file": "/home/aditya/hqc/tests/bench/benchmark_kem.c",
+  "output": "tests/bench/CMakeFiles/benchmark_kem_hqc_1.dir/benchmark_kem.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/bench",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/tests/bench -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-3 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/src/common/hqc-3 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-3 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-3 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/benchmark_kem_hqc_3.dir/benchmark_kem.c.o -c /home/aditya/hqc/tests/bench/benchmark_kem.c",
+  "file": "/home/aditya/hqc/tests/bench/benchmark_kem.c",
+  "output": "tests/bench/CMakeFiles/benchmark_kem_hqc_3.dir/benchmark_kem.c.o"
+},
+{
+  "directory": "/home/aditya/hqc/src/tests/bench",
+  "command": "/usr/bin/cc -DAVX2_MODE -DHQC_ARCH_X86_64=1 -DHQC_ARCH_X86_64_AVX256=1 -I/home/aditya/hqc/tests/bench -I/home/aditya/hqc/src/common -I/home/aditya/hqc/src/x86_64/hqc-5 -I/home/aditya/hqc/lib/fips202 -I/home/aditya/hqc/src/common/hqc-5 -I/home/aditya/hqc/src/x86_64/common -I/home/aditya/hqc/src/x86_64/common/hqc-5 -I/home/aditya/hqc/src/x86_64/avx256 -I/home/aditya/hqc/src/x86_64/avx256/hqc-5 -std=c99 -Wall -Werror -Wextra -Wmissing-prototypes -Wpedantic -Wredundant-decls -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul -mpopcnt -O3 -o CMakeFiles/benchmark_kem_hqc_5.dir/benchmark_kem.c.o -c /home/aditya/hqc/tests/bench/benchmark_kem.c",
+  "file": "/home/aditya/hqc/tests/bench/benchmark_kem.c",
+  "output": "tests/bench/CMakeFiles/benchmark_kem_hqc_5.dir/benchmark_kem.c.o"
+}
+]

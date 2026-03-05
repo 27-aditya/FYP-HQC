@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/test_api_hqc_3.dir/link.d CMakeFiles/test_api_hqc_3.dir/tests_main.c.o CMakeFiles/test_api_hqc_3.dir/test_kem.c.o CMakeFiles/test_api_hqc_3.dir/test_pke.c.o -o test_api_hqc_3  ../libmunit.a ../../src/libhqc_3_x86_64.a ../../lib/libfips202.a

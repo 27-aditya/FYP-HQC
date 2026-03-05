@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/test_kat_hqc_5.dir/link.d CMakeFiles/test_kat_hqc_5.dir/test_kat.c.o -o test_kat_hqc_5  ../../src/libhqc_5_x86_64.a ../../lib/libfips202.a

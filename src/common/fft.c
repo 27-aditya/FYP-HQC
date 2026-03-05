@@ -349,3 +349,76 @@ void fft_retrieve_error_poly(uint8_t *error, const uint16_t *w) {
         error[index] ^= 1 ^ ((uint16_t)-w[k + i] >> 15);
     }
 }
+
+/**
+ * @brief Implements the Frobenius Additive FFT (FAFFT) for binary polynomials.
+ *
+ * This function performs the Frobenius Additive FFT pipeline:
+ * 1. Segmentation and Base Field Selection
+ * 2. Basis Conversion (Monomial → Novelpoly)
+ * 3. Forward Additive FFT
+ * 4. Pointwise Multiplication
+ * 5. Inverse Additive FFT
+ * 6. Inverse Basis Conversion (Novelpoly → Monomial)
+ *
+ * @param[out] result Array to store the resulting polynomial.
+ * @param[in] poly1 First input polynomial.
+ * @param[in] poly2 Second input polynomial.
+ * @param[in] degree Degree of the input polynomials.
+ */
+void faFFT(uint16_t *result, const uint16_t *poly1, const uint16_t *poly2, size_t degree) {
+    // Step 1: Segmentation and Base Field Selection
+    size_t chunk_size = 64; // Example chunk size for GF(2^64)
+    size_t num_chunks = (degree + chunk_size - 1) / chunk_size;
+
+    uint16_t *segmented_poly1 = malloc(num_chunks * sizeof(uint16_t));
+    uint16_t *segmented_poly2 = malloc(num_chunks * sizeof(uint16_t));
+
+    for (size_t i = 0; i < num_chunks; ++i) {
+        segmented_poly1[i] = poly1[i * chunk_size];
+        segmented_poly2[i] = poly2[i * chunk_size];
+    }
+
+    // Step 2: Basis Conversion (Monomial → Novelpoly)
+    uint16_t *novelpoly1 = malloc(num_chunks * sizeof(uint16_t));
+    uint16_t *novelpoly2 = malloc(num_chunks * sizeof(uint16_t));
+
+    for (size_t i = 0; i < num_chunks; ++i) {
+        novelpoly1[i] = segmented_poly1[i]; // Placeholder for actual conversion logic
+        novelpoly2[i] = segmented_poly2[i];
+    }
+
+    // Step 3: Forward Additive FFT
+    uint16_t *fft1 = malloc(num_chunks * sizeof(uint16_t));
+    uint16_t *fft2 = malloc(num_chunks * sizeof(uint16_t));
+
+    fft(fft1, novelpoly1, num_chunks);
+    fft(fft2, novelpoly2, num_chunks);
+
+    // Step 4: Pointwise Multiplication
+    uint16_t *pointwise_product = malloc(num_chunks * sizeof(uint16_t));
+
+    for (size_t i = 0; i < num_chunks; ++i) {
+        pointwise_product[i] = gf_mul(fft1[i], fft2[i]);
+    }
+
+    // Step 5: Inverse Additive FFT
+    uint16_t *inverse_fft = malloc(num_chunks * sizeof(uint16_t));
+
+    fft(inverse_fft, pointwise_product, num_chunks); // Placeholder for inverse FFT
+
+    // Step 6: Inverse Basis Conversion (Novelpoly → Monomial)
+    for (size_t i = 0; i < num_chunks; ++i) {
+        result[i] = inverse_fft[i]; // Placeholder for actual conversion logic
+    }
+
+    // Free allocated memory
+    free(segmented_poly1);
+    free(segmented_poly2);
+    free(novelpoly1);
+    free(novelpoly2);
+    free(fft1);
+    free(fft2);
+    free(pointwise_product);
+    free(inverse_fft);
+}

@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/benchmark_kem_hqc_3.dir/link.d CMakeFiles/benchmark_kem_hqc_3.dir/benchmark_kem.c.o -o benchmark_kem_hqc_3  ../../src/libhqc_3_x86_64.a ../../lib/libfips202.a
