@@ -57,6 +57,7 @@ void vect_generate_random_support2(shake256_xof_ctx *ctx, uint32_t *support, uin
 }
 
 void vect_write_support_to_vector(__m256i *v, uint32_t *support, uint16_t weight) {
+#ifdef USE_TOWER_FIELD
     __m256i bit256[PARAM_OMEGA_R], bloc256[PARAM_OMEGA_R];
     __m256i posCmp256 = _mm256_set_epi64x(3, 2, 1, 0);
     for (uint32_t i = 0; i < weight; i++) {
@@ -74,6 +75,31 @@ void vect_write_support_to_vector(__m256i *v, uint32_t *support, uint16_t weight
         for (uint32_t j = 0; j < weight; j++) aux ^= bit256[j] & _mm256_cmpeq_epi64(bloc256[j], i256);
         _mm256_storeu_si256(&v[i], _mm256_xor_si256(_mm256_loadu_si256(&v[i]), aux));
     }
+#else
+    __m256i accum[LOOP_SIZE];
+    for (uint32_t i = 0; i < LOOP_SIZE; i++) {
+        accum[i] = _mm256_setzero_si256();
+    }
+
+    for (uint32_t i = 0; i < weight; i++) {
+        uint32_t vec_idx = support[i] >> 8;
+        uint32_t lane = (support[i] >> 6) & 0x3U;
+        uint64_t bit64 = 1ULL << (support[i] & 0x3FU);
+
+        uint64_t m0 = bit64 & (uint64_t)-(lane == 0U);
+        uint64_t m1 = bit64 & (uint64_t)-(lane == 1U);
+        uint64_t m2 = bit64 & (uint64_t)-(lane == 2U);
+        uint64_t m3 = bit64 & (uint64_t)-(lane == 3U);
+        __m256i bit256 = _mm256_set_epi64x((long long)m3, (long long)m2, (long long)m1, (long long)m0);
+
+        accum[vec_idx] = _mm256_xor_si256(accum[vec_idx], bit256);
+    }
+
+    for (uint32_t i = 0; i < LOOP_SIZE; i++) {
+        _mm_prefetch((const char*)&v[i + 4], _MM_HINT_T0);
+        _mm256_storeu_si256(&v[i], _mm256_xor_si256(_mm256_loadu_si256(&v[i]), accum[i]));
+    }
+#endif
 }
 
 void vect_sample_fixed_weight1(shake256_xof_ctx *ctx, __m256i *v, uint16_t weight) {
