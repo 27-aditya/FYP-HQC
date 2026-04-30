@@ -10,8 +10,8 @@
 #include "parameters.h"
 #include "symmetric.h"
 
-#define NB_TEST    100
-#define NB_SAMPLES 1000
+#define NB_TEST    10
+#define NB_SAMPLES 100
 
 inline static uint64_t cpucyclesStart(void) {
     unsigned hi, lo;

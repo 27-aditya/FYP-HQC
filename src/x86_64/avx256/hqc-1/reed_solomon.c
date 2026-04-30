@@ -219,11 +219,24 @@ void reed_solomon_encode(uint64_t *cdw, const uint64_t *msg) {
 
     memcpy(msg_bytes, msg, PARAM_K);
 
+#ifdef USE_TOWER_FIELD
+    __m256i param256_tower[2] = {
+        gf_poly_to_tower_vect(param256[0]),
+        gf_poly_to_tower_vect(param256[1])
+    };
+#endif
+
     for (int16_t i = PARAM_K - 1; i >= 0; --i) {
         gate_value = msg_bytes[i] ^ cdw_bytes[PARAM_N1 - PARAM_K - 1];
         __m256i gate256 = _mm256_set1_epi16(gate_value);
+#ifdef USE_TOWER_FIELD
+        __m256i gate256_tower = gf_poly_to_tower_vect(gate256);
+        tmp256[0] = gf_tower_to_poly_vect(gf_mul_vect_tower_noconv(gate256_tower, param256_tower[0]));
+        tmp256[1] = gf_tower_to_poly_vect(gf_mul_vect_tower_noconv(gate256_tower, param256_tower[1]));
+#else
         tmp256[0] = gf_mul_vect(gate256, param256[0]);
         tmp256[1] = gf_mul_vect(gate256, param256[1]);
+#endif
 
         for (size_t k = PARAM_N1 - PARAM_K - 1; k; --k) {
             cdw_bytes[k] = cdw_bytes[k - 1] ^ tmp.arr16[k];
@@ -244,17 +257,28 @@ void reed_solomon_encode(uint64_t *cdw, const uint64_t *msg) {
  */
 void compute_syndromes(__m256i *syndromes256, uint8_t *cdw) {
     uint16_t *syndromes = (uint16_t *)syndromes256;
-    syndromes256[0] = _mm256_set1_epi16(cdw[0]);
+#ifdef USE_TOWER_FIELD
+    __m256i s1 = gf_poly_to_tower_vect(_mm256_set1_epi16(cdw[0]));
+    __m256i s2 = s1;
 
     for (size_t i = 0; i < PARAM_N1 - 1; ++i) {
-        syndromes256[0] ^= gf_mul_vect(_mm256_set1_epi16(cdw[i + 1]), alpha_ij256_1[i]);
+        __m256i c_tower = gf_poly_to_tower_vect(_mm256_set1_epi16(cdw[i + 1]));
+        s1 ^= gf_mul_vect_tower_noconv(c_tower, gf_poly_to_tower_vect(alpha_ij256_1[i]));
+        s2 ^= gf_mul_vect_tower_noconv(c_tower, gf_poly_to_tower_vect(alpha_ij256_2[i]));
     }
 
+    syndromes256[0] = gf_tower_to_poly_vect(s1);
+    __m256i last_syndromes256 = gf_tower_to_poly_vect(s2);
+#else
+    syndromes256[0] = _mm256_set1_epi16(cdw[0]);
     __m256i last_syndromes256 = _mm256_set1_epi16(cdw[0]);
 
     for (size_t i = 0; i < PARAM_N1 - 1; ++i) {
-        last_syndromes256 ^= gf_mul_vect(_mm256_set1_epi16(cdw[i + 1]), alpha_ij256_2[i]);
+        __m256i c_vect = _mm256_set1_epi16(cdw[i + 1]);
+        syndromes256[0] ^= gf_mul_vect(c_vect, alpha_ij256_1[i]);
+        last_syndromes256 ^= gf_mul_vect(c_vect, alpha_ij256_2[i]);
     }
+#endif
 
     __m128i *s128 = (__m128i *)&last_syndromes256;
     _mm_store_si128((__m128i *)(syndromes + 16), *s128);

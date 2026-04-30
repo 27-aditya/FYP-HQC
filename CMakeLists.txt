@@ -22,6 +22,7 @@ if(HQC_ARCH STREQUAL "ref")
 else()
     add_compile_definitions(HQC_ARCH_X86_64=1)
     add_compile_definitions(HQC_ARCH_X86_64_AVX256=1)
+    set(HQC_X86_IMPL "avx256" CACHE STRING "x86_64 implementation variant")
 endif()
 
 # -----------------------------------------------------------------------------
@@ -46,6 +47,24 @@ if(HQC_ARCH STREQUAL "x86_64")
                 -funroll-all-loops -flto -mavx -mavx2 -mbmi -mpclmul
         )
     endif()
+endif()
+
+# -----------------------------------------------------------------------------
+# TOWER FIELD OPTION
+# -----------------------------------------------------------------------------
+option(USE_TOWER_FIELD
+    "Replace PCLMUL GF(2^8) multiplication with the constant-time tower-field \
+implementation (GF(2^2) < GF(2^4) < GF(2^8)) in the x86_64 AVX2 path."
+    OFF)
+
+if(USE_TOWER_FIELD)
+    if(NOT HQC_ARCH STREQUAL "x86_64")
+        message(FATAL_ERROR "USE_TOWER_FIELD requires HQC_ARCH=x86_64")
+    endif()
+    add_compile_definitions(USE_TOWER_FIELD=1)
+    message(STATUS "Tower-field GF(2^8) arithmetic: ENABLED")
+else()
+    message(STATUS "Tower-field GF(2^8) arithmetic: disabled (using PCLMUL)")
 endif()
 
 # -----------------------------------------------------------------------------

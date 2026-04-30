@@ -15,6 +15,15 @@
 #include "gf.h"
 #include "parameters.h"
 
+#ifdef USE_TOWER_FIELD
+#define FFT_MUL gf_mul_tower_noconv
+#define FFT_SQ  gf_sq_tower_noconv
+#else
+#define FFT_MUL gf_mul
+#define FFT_SQ  gf_square
+#endif
+
+
 static void compute_fft_betas(uint16_t *betas);
 static void compute_subset_sums(uint16_t *subset_sums, const uint16_t *set, uint16_t set_size);
 static void radix(uint16_t *f0, uint16_t *f1, const uint16_t *f, uint32_t m_f);
@@ -188,7 +197,7 @@ static void fft_rec(uint16_t *w, uint16_t *f, size_t f_coeffs, uint8_t m, uint32
     // Step 1
     if (m_f == 1) {
         for (i = 0; i < m; ++i) {
-            tmp[i] = gf_mul(betas[i], f[1]);
+            tmp[i] = FFT_MUL(betas[i], f[1]);
         }
 
         w[0] = f[0];
@@ -209,8 +218,8 @@ static void fft_rec(uint16_t *w, uint16_t *f, size_t f_coeffs, uint8_t m, uint32
         x = 1;
         x <<= m_f;
         for (i = 1; i < x; ++i) {
-            beta_m_pow = gf_mul(beta_m_pow, betas[m - 1]);
-            f[i] = gf_mul(beta_m_pow, f[i]);
+            beta_m_pow = FFT_MUL(beta_m_pow, betas[m - 1]);
+            f[i] = FFT_MUL(beta_m_pow, f[i]);
         }
     }
 
@@ -219,8 +228,13 @@ static void fft_rec(uint16_t *w, uint16_t *f, size_t f_coeffs, uint8_t m, uint32
 
     // Step 4: compute gammas and deltas
     for (i = 0; i + 1 < m; ++i) {
-        gammas[i] = gf_mul(betas[i], gf_inverse(betas[m - 1]));
-        deltas[i] = gf_square(gammas[i]) ^ gammas[i];
+#ifdef USE_TOWER_FIELD
+        uint16_t inv_beta = gf_poly_to_tower(gf_inverse(gf_tower_to_poly(betas[m - 1])));
+        gammas[i] = FFT_MUL(betas[i], inv_beta);
+#else
+        gammas[i] = FFT_MUL(betas[i], gf_inverse(betas[m - 1]));
+#endif
+        deltas[i] = FFT_SQ(gammas[i]) ^ gammas[i];
     }
 
     // Compute gammas sums
@@ -235,7 +249,7 @@ static void fft_rec(uint16_t *w, uint16_t *f, size_t f_coeffs, uint8_t m, uint32
         w[0] = u[0];
         w[k] = u[0] ^ f1[0];
         for (i = 1; i < k; ++i) {
-            w[i] = u[i] ^ gf_mul(gammas_sums[i], f1[0]);
+            w[i] = u[i] ^ FFT_MUL(gammas_sums[i], f1[0]);
             w[k + i] = w[i] ^ f1[0];
         }
     } else {
@@ -246,7 +260,7 @@ static void fft_rec(uint16_t *w, uint16_t *f, size_t f_coeffs, uint8_t m, uint32
         w[0] = u[0];
         w[k] ^= u[0];
         for (i = 1; i < k; ++i) {
-            w[i] = u[i] ^ gf_mul(gammas_sums[i], v[i]);
+            w[i] = u[i] ^ FFT_MUL(gammas_sums[i], v[i]);
             w[k + i] ^= w[i];
         }
     }
@@ -285,6 +299,17 @@ void fft(uint16_t *w, const uint16_t *f, size_t f_coeffs) {
     // Follows Gao and Mateer algorithm
     compute_fft_betas(betas);
 
+#ifdef USE_TOWER_FIELD
+    // Convert inputs and constants to tower basis
+    uint16_t f_tower[1 << PARAM_FFT] = {0};
+    for (i = 0; i < (1 << PARAM_FFT); ++i) {
+        f_tower[i] = gf_poly_to_tower(f[i]);
+    }
+    for (i = 0; i < PARAM_M - 1; ++i) {
+        betas[i] = gf_poly_to_tower(betas[i]);
+    }
+#endif
+
     // Step 1: PARAM_FFT > 1, nothing to do
 
     // Compute gammas sums
@@ -293,11 +318,15 @@ void fft(uint16_t *w, const uint16_t *f, size_t f_coeffs) {
     // Step 2: beta_m = 1, nothing to do
 
     // Step 3
+#ifdef USE_TOWER_FIELD
+    radix(f0, f1, f_tower, PARAM_FFT);
+#else
     radix(f0, f1, f, PARAM_FFT);
+#endif
 
     // Step 4: Compute deltas
     for (i = 0; i < PARAM_M - 1; ++i) {
-        deltas[i] = gf_square(betas[i]) ^ betas[i];
+        deltas[i] = FFT_SQ(betas[i]) ^ betas[i];
     }
 
     // Step 5
@@ -316,9 +345,16 @@ void fft(uint16_t *w, const uint16_t *f, size_t f_coeffs) {
 
     // Find other roots
     for (i = 1; i < k; ++i) {
-        w[i] = u[i] ^ gf_mul(betas_sums[i], v[i]);
+        w[i] = u[i] ^ FFT_MUL(betas_sums[i], v[i]);
         w[k + i] ^= w[i];
     }
+
+#ifdef USE_TOWER_FIELD
+    // Convert the evaluated results back to polynomial basis
+    for (i = 0; i < (size_t)(1 << PARAM_M); ++i) {
+        w[i] = gf_tower_to_poly(w[i]);
+    }
+#endif
 }
 
 /**

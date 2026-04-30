@@ -1,6 +1,14 @@
 /**
  * @file gf.h
  * @brief Header file of gf.c
+ *
+ * When compiled with -DUSE_TOWER_FIELD, the vectorised 16-way multiplication
+ * gf_mul_vect() is transparently redirected to gf_mul_vect_tower() from
+ * gf_tower.c.  The scalar gf_mul() is similarly redirected to gf_mul_tower().
+ * All other interfaces (gf_square, gf_inverse, gf_generate) remain unchanged.
+ *
+ * To enable the tower path:
+ *   cmake -DHQC_ARCH=x86_64 -DUSE_TOWER_FIELD=ON ...
  */
 
 #ifndef HQC_GF_H
@@ -9,6 +17,10 @@
 #include <immintrin.h>
 #include <stddef.h>
 #include <stdint.h>
+
+#ifdef USE_TOWER_FIELD
+#include "gf_tower.h"
+#endif
 
 /**
  * @brief  Build a 256-bit AVX2 register from two 128-bit halves.
@@ -107,8 +119,16 @@ static const __m256i red[7] = {
 
 void gf_generate(uint16_t *exp, uint16_t *log, const int16_t m);
 
+#ifndef USE_TOWER_FIELD
+/* Standard PCLMUL-based implementations */
 uint16_t gf_mul(uint16_t a, uint16_t b);
 __m256i gf_mul_vect(__m256i a, __m256i b);
+#else
+/* Tower-field implementations — declared in gf_tower.h */
+static inline uint16_t gf_mul(uint16_t a, uint16_t b) { return gf_mul_tower(a, b); }
+static inline __m256i gf_mul_vect(__m256i a, __m256i b) { return gf_mul_vect_tower(a, b); }
+#endif
+
 uint16_t gf_square(uint16_t a);
 uint16_t gf_inverse(uint16_t a);
 

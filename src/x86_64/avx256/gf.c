@@ -69,6 +69,7 @@ static uint16_t gf_reduce(uint16_t x) {
     return x;
 }
 
+#ifndef USE_TOWER_FIELD
 /**
  * Multiplies two elements of GF(2^8) using pclmulqdq.
  */
@@ -123,6 +124,7 @@ __m256i gf_mul_vect(__m256i a, __m256i b) {
     ret &= lastMask;
     return ret;
 }
+#endif /* !USE_TOWER_FIELD */
 
 /**
  * Standard GF(2^8) squaring.
