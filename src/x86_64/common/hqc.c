@@ -34,12 +34,13 @@ void hqc_pke_keygen(uint8_t *ek_pke, uint8_t *dk_pke, uint8_t *seed) {
 
     hash_i(keypair_seed, seed);
     xof_init(&dk_xof_ctx, seed_dk, SEED_BYTES);
-    vect_sample_fixed_weight1(&dk_xof_ctx, y, PARAM_OMEGA);
+    uint32_t y_support[PARAM_OMEGA] = {0};
+    vect_sample_fixed_weight1_support(&dk_xof_ctx, y, y_support, PARAM_OMEGA);
     vect_sample_fixed_weight1(&dk_xof_ctx, x, PARAM_OMEGA);
 
     xof_init(&ek_xof_ctx, seed_ek, SEED_BYTES);
     vect_set_random(&ek_xof_ctx, (uint64_t *)h);
-    vect_mul(tmp, y, h);
+    vect_mul_sparse(tmp, h, y_support, PARAM_OMEGA);
 
     uint64_t s[VEC_N_256_SIZE_64] = {0};
     vect_add(s, (uint64_t *)x, (uint64_t *)tmp, VEC_N_256_SIZE_64);
@@ -66,6 +67,7 @@ void hqc_pke_keygen(uint8_t *ek_pke, uint8_t *dk_pke, uint8_t *seed) {
     // Zeroize sensitive data
     memset_zero(keypair_seed, sizeof keypair_seed);
     memset_zero(&dk_xof_ctx, sizeof dk_xof_ctx);
+    memset_zero(y_support, sizeof y_support);
 
     free(h); free(y); free(x); free(tmp);
 }
@@ -81,19 +83,20 @@ void hqc_pke_encrypt(ciphertext_pke_t *c_pke, const uint8_t *ek_pke, const uint6
 
     xof_init(&theta_xof_ctx, theta, SEED_BYTES);
     hqc_ek_pke_from_string((uint64_t *)h, (uint64_t *)s, ek_pke);
-    vect_sample_fixed_weight2(&theta_xof_ctx, r2, PARAM_OMEGA_R);
+    uint32_t r2_support[PARAM_OMEGA_R] = {0};
+    vect_sample_fixed_weight2_support(&theta_xof_ctx, r2, r2_support, PARAM_OMEGA_R);
     vect_sample_fixed_weight2(&theta_xof_ctx, e, PARAM_OMEGA_E);
     vect_sample_fixed_weight2(&theta_xof_ctx, r1, PARAM_OMEGA_R);
 
     // Compute u = r1 + r2.h
-    vect_mul(tmp, r2, h);
+    vect_mul_sparse(tmp, h, r2_support, PARAM_OMEGA_R);
     vect_add(c_pke->u, (uint64_t *)r1, (uint64_t *)tmp, VEC_N_256_SIZE_64);
 
     // Compute v = C.encode(m)
     code_encode(c_pke->v, m);
 
     // Compute v = C.encode(m) + Truncate(s.r2 + e)
-    vect_mul(tmp, r2, s);
+    vect_mul_sparse(tmp, s, r2_support, PARAM_OMEGA_R);
     uint64_t tmp_v[VEC_N_256_SIZE_64] = {0};
     vect_add(tmp_v, (uint64_t *)e, (uint64_t *)tmp, VEC_N_256_SIZE_64);
     vect_truncate(tmp_v);
@@ -121,6 +124,7 @@ void hqc_pke_encrypt(ciphertext_pke_t *c_pke, const uint8_t *ek_pke, const uint6
     // Zeroize sensitive data
     memset_zero((uint64_t *)r1, VEC_N_256_NUM_WORDS * sizeof(__m256i));
     memset_zero((uint64_t *)r2, VEC_N_256_NUM_WORDS * sizeof(__m256i));
+    memset_zero(r2_support, sizeof r2_support);
     memset_zero((uint64_t *)e, VEC_N_256_NUM_WORDS * sizeof(__m256i));
     memset_zero(tmp_v, sizeof tmp_v);
     memset_zero(&theta_xof_ctx, sizeof theta_xof_ctx);

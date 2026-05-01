@@ -17,4 +17,7 @@ uint8_t vect_compare(const uint8_t *v1, const uint8_t *v2, uint32_t size);
 void vect_truncate(uint64_t *v);
 void vect_print(const uint64_t *v, const uint32_t size);
 
+void vect_mul_sparse(__m256i *o, const __m256i *dense, const uint32_t *support, uint16_t weight);
+void vect_sample_fixed_weight1_support(shake256_xof_ctx *ctx, __m256i *v, uint32_t *support, uint16_t weight);
+void vect_sample_fixed_weight2_support(shake256_xof_ctx *ctx, __m256i *v, uint32_t *support, uint16_t weight);
 #endif

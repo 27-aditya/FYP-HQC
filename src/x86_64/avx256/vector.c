@@ -168,3 +168,124 @@ void vect_print(const uint64_t *v, const uint32_t size) {
     uint8_t tmp[VEC_N_SIZE_BYTES] = {0}; memcpy(tmp, v, (size < VEC_N_SIZE_BYTES) ? size : VEC_N_SIZE_BYTES);
     for (uint32_t i = 0; i < size; ++i) printf("%02x", tmp[i]);
 }
+/**
+ * @brief XOR a cyclic-left-shift of poly by s bits into o.
+ *
+ * Implements o ^= poly * X^s mod (X^N - 1) by splitting into two
+ * non-overlapping linear shifts:
+ *   Part 1: poly[0 .. N-s-1] left-shifted by s → o[s .. N-1]
+ *   Part 2: poly[N-s .. N-1] right-shifted by (N-s) → o[0 .. s-1]
+ * The two parts write to disjoint bit regions, so no explicit reduction needed.
+ */
+static void vect_xor_rot(uint64_t * restrict o, const uint64_t * restrict p, uint32_t s) {
+    /*
+     * XOR (p * X^s mod X^N - 1) into o.
+     * Strategy: linear left-shift p by s into a 2*words scratch buffer,
+     * then fold bits [N .. N+s-1] back to [0 .. s-1], then XOR into o.
+     */
+    const uint32_t N     = PARAM_N;
+    const uint32_t words = VEC_N_SIZE_64;
+    const uint32_t ws    = s >> 6;
+    const uint32_t bs    = s & 63U;
+    const uint32_t nmod  = N & 63U;
+
+    /* scratch[0..words+ws] accumulates the linear shift */
+    uint64_t scratch[2 * VEC_N_SIZE_64 + 2];
+    memset(scratch, 0, sizeof(scratch));
+
+    if (bs == 0) {
+        for (uint32_t i = 0; i < words; i++)
+            scratch[i + ws] ^= p[i];
+    } else {
+        uint32_t comp = 64U - bs;
+        for (uint32_t i = 0; i < words; i++) {
+            scratch[i + ws]     ^= p[i] << bs;
+            scratch[i + ws + 1] ^= p[i] >> comp;
+        }
+    }
+
+    /* Fold: bits at positions N .. N+s-1 wrap to 0 .. s-1.
+     * These live in scratch[words-1] bits [nmod..63] and scratch[words..words+ws]. */
+    if (nmod == 0) {
+        /* Overflow starts at a clean word boundary */
+        for (uint32_t i = 0; i <= ws + 1; i++)
+            scratch[i] ^= scratch[words + i];
+    } else {
+        /* High bits of scratch[words-1] are overflow */
+        uint64_t carry = scratch[words - 1] >> nmod;
+        scratch[words - 1] &= (UINT64_C(1) << nmod) - 1;
+        scratch[0] ^= carry;
+        /* Remaining overflow words, right-shifted by nmod to align */
+        uint32_t comp2 = 64U - nmod;
+        for (uint32_t i = 0; i <= ws; i++) {
+            scratch[i]     ^= scratch[words + i] << comp2;   /* low part from next  */
+            scratch[i + 1] ^= scratch[words + i] >> nmod;    /* high part to next+1 */
+        }
+    }
+
+    /* XOR scratch[0..words-1] into o */
+    uint32_t i = 0;
+    for (; i + 3 < words; i += 4)
+        _mm256_storeu_si256((__m256i *)(o + i),
+            _mm256_xor_si256(_mm256_loadu_si256((__m256i *)(o + i)),
+                             _mm256_loadu_si256((__m256i *)(scratch + i))));
+    for (; i < words; i++) o[i] ^= scratch[i];
+}
+
+/**
+ * @brief Sparse-times-dense polynomial multiplication in GF(2)[X]/(X^N-1).
+ *
+ * Replaces a full Karatsuba dense×dense vect_mul when one operand is sparse.
+ * For each of the `weight` set positions in the sparse vector (given by its
+ * support), XORs a cyclic shift of `dense` into `o`.
+ *
+ * Complexity: O(weight × N/256) AVX2 XOR ops vs O((N/64)^1.58) CLMULs.
+ *
+ * @param[out] o       Output polynomial (zeroed on entry).
+ * @param[in]  dense   Dense polynomial (the non-sparse operand).
+ * @param[in]  support Positions of set bits in the sparse polynomial.
+ * @param[in]  weight  Hamming weight of the sparse polynomial.
+ */
+void vect_mul_sparse(__m256i *o, const __m256i *dense,
+                     const uint32_t *support, uint16_t weight) {
+    memset(o, 0, LOOP_SIZE * sizeof(__m256i));
+    uint64_t       *o64 = (uint64_t *)o;
+    const uint64_t *d64 = (const uint64_t *)dense;
+    for (uint16_t i = 0; i < weight; i++)
+        vect_xor_rot(o64, d64, support[i]);
+}
+
+/**
+ * @brief XOR a cyclic-left-shift of poly by s bits into o.
+ *
+ * Implements o ^= poly * X^s mod (X^N - 1) by splitting into two
+ * non-overlapping linear shifts:
+ *   Part 1: poly[0 .. N-s-1] left-shifted by s → o[s .. N-1]
+ *   Part 2: poly[N-s .. N-1] right-shifted by (N-s) → o[0 .. s-1]
+ * The two parts write to disjoint bit regions, so no explicit reduction needed.
+ */
+/**
+ * @brief Sparse-times-dense polynomial multiplication in GF(2)[X]/(X^N-1).
+ *
+ * Replaces a full Karatsuba dense×dense vect_mul when one operand is sparse.
+ * For each of the `weight` set positions in the sparse vector (given by its
+ * support), XORs a cyclic shift of `dense` into `o`.
+ *
+ * Complexity: O(weight × N/256) AVX2 XOR ops vs O((N/64)^1.58) CLMULs.
+ *
+ * @param[out] o       Output polynomial (zeroed on entry).
+ * @param[in]  dense   Dense polynomial (the non-sparse operand).
+ * @param[in]  support Positions of set bits in the sparse polynomial.
+ * @param[in]  weight  Hamming weight of the sparse polynomial.
+ */
+void vect_sample_fixed_weight1_support(shake256_xof_ctx *ctx, __m256i *v,
+                                       uint32_t *support, uint16_t weight) {
+    vect_generate_random_support1(ctx, support, weight);
+    vect_write_support_to_vector(v, support, weight);
+}
+
+void vect_sample_fixed_weight2_support(shake256_xof_ctx *ctx, __m256i *v,
+                                       uint32_t *support, uint16_t weight) {
+    vect_generate_random_support2(ctx, support, weight);
+    vect_write_support_to_vector(v, support, weight);
+}

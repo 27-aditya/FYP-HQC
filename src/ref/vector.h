@@ -23,4 +23,7 @@ void vect_truncate(uint64_t *v);
 
 void vect_print(const uint64_t *v, const uint32_t size);
 
+void vect_mul_sparse(uint64_t *o, const uint64_t *dense, const uint32_t *support, uint16_t weight);
+void vect_sample_fixed_weight1_support(shake256_xof_ctx *ctx, uint64_t *v, uint32_t *support, uint16_t weight);
+void vect_sample_fixed_weight2_support(shake256_xof_ctx *ctx, uint64_t *v, uint32_t *support, uint16_t weight);
 #endif  // HQC_VECTOR_H

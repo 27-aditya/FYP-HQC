@@ -297,3 +297,33 @@ void vect_print(const uint64_t *v, const uint32_t size) {
         }
     }
 }
+
+static void vect_xor_rot_ref(uint64_t * restrict o, const uint64_t * restrict p, uint32_t s) {
+    const uint32_t words = VEC_N_SIZE_64;
+    if (s == 0) { for (uint32_t i = 0; i < words; i++) o[i] ^= p[i]; return; }
+    const uint32_t ws1 = s >> 6, bs1 = s & 63U, comp1 = 64U - bs1;
+    const uint32_t s2 = PARAM_N - s, ws2 = s2 >> 6, bs2 = s2 & 63U, comp2 = 64U - bs2;
+    if (bs1 == 0) { for (uint32_t i = 0; i + ws1 < words; i++) o[i + ws1] ^= p[i]; }
+    else { for (uint32_t i = 0; i + ws1 < words; i++) { o[i+ws1] ^= p[i] << bs1; if (i+ws1+1 < words) o[i+ws1+1] ^= p[i] >> comp1; } }
+    if (bs2 == 0) { for (uint32_t i = ws2; i < words; i++) o[i - ws2] ^= p[i]; }
+    else { for (uint32_t i = ws2; i < words; i++) { o[i-ws2] ^= p[i] >> bs2; if (i-ws2+1 < words) o[i-ws2+1] ^= p[i] << comp2; } }
+}
+
+void vect_mul_sparse(uint64_t *o, const uint64_t *dense,
+                     const uint32_t *support, uint16_t weight) {
+    memset(o, 0, VEC_N_SIZE_BYTES);
+    for (uint16_t i = 0; i < weight; i++)
+        vect_xor_rot_ref(o, dense, support[i]);
+}
+
+void vect_sample_fixed_weight1_support(shake256_xof_ctx *ctx, uint64_t *v,
+                                       uint32_t *support, uint16_t weight) {
+    vect_generate_random_support1(ctx, support, weight);
+    vect_write_support_to_vector(v, support, weight);
+}
+
+void vect_sample_fixed_weight2_support(shake256_xof_ctx *ctx, uint64_t *v,
+                                       uint32_t *support, uint16_t weight) {
+    vect_generate_random_support2(ctx, support, weight);
+    vect_write_support_to_vector(v, support, weight);
+}
